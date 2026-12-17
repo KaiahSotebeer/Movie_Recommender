@@ -1,5 +1,5 @@
 # Movie Recommender User Guide
-The The Movie Recommender Application helps users decide what movie to watch. Users can search based on genre, release year, rating, and popularity instead of looking through thousands of movies. It  focuses on finding top-rated moviess and presenting them to users.
+The Movie Recommender Application helps users decide what movie to watch. Users can search based on genre, release year, rating, and popularity instead of looking through thousands of movies. It  focuses on finding top-rated movies and presenting them to users.
 
 **Movie Recommender contains two files, main.py and app.py. main.py contains the main functionality of the search system including collecting preferences, connecting to the TMDB API, sorting and filtering movie data, and retrieving the relevant movie information.** 
 
